@@ -153,7 +153,7 @@ pip install pdf2docx
 Inside backend create folders:
 
 ```
-backend/uploads
+backend/uploads/uploaded
 backend/converted
 ```
 
